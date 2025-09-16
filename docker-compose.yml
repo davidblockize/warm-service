@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  gpu-warmer:
+    build: .
+    container_name: gpu-warmer-server
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./gpu_warmer_config.json:/app/gpu_warmer_config.json
+      - ./logs:/app/logs
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+    runtime: nvidia
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

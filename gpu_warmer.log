@@ -1,0 +1,159 @@
+2025-09-16 08:57:44,883 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:8000
+2025-09-16 08:57:44,898 - __main__ - WARNING - Failed to auto-detect GPU type: Uninitialized, using defaults
+2025-09-16 08:57:44,907 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 08:57:44,907 - __main__ - INFO - GPU Warming Server started
+2025-09-16 08:57:58,238 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 08:57:58,238 - __main__ - INFO - Received signal 2, shutting down...
+2025-09-16 08:58:15,472 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:9945
+2025-09-16 08:58:15,485 - __main__ - WARNING - Failed to auto-detect GPU type: Uninitialized, using defaults
+2025-09-16 08:58:15,495 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 08:58:15,495 - __main__ - INFO - GPU Warming Server started
+2025-09-16 08:58:15,497 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 08:58:39,092 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:8080
+2025-09-16 08:58:39,105 - __main__ - WARNING - Failed to auto-detect GPU type: Uninitialized, using defaults
+2025-09-16 08:58:39,115 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 08:58:39,115 - __main__ - INFO - GPU Warming Server started
+2025-09-16 09:00:40,462 - __main__ - ERROR - Failed to get GPU info: 'str' object has no attribute 'decode'
+2025-09-16 09:00:51,783 - __main__ - ERROR - Failed to get GPU info: 'str' object has no attribute 'decode'
+2025-09-16 09:01:21,451 - __main__ - ERROR - Failed to get GPU info: 'str' object has no attribute 'decode'
+2025-09-16 09:03:37,665 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 09:03:37,666 - __main__ - INFO - Received signal 2, shutting down...
+2025-09-16 09:03:44,272 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:8080
+2025-09-16 09:03:44,285 - __main__ - WARNING - Failed to auto-detect GPU type: Uninitialized, using defaults
+2025-09-16 09:03:44,295 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 09:03:44,295 - __main__ - INFO - GPU Warming Server started
+2025-09-16 09:04:52,723 - __main__ - ERROR - Failed to get GPU info: 'str' object has no attribute 'decode'
+2025-09-16 09:05:01,370 - __main__ - ERROR - Failed to get GPU info: 'str' object has no attribute 'decode'
+2025-09-16 09:05:10,009 - __main__ - ERROR - Failed to get GPU info: 'str' object has no attribute 'decode'
+2025-09-16 09:06:15,087 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 09:06:15,088 - __main__ - INFO - Received signal 15, shutting down...
+2025-09-16 09:06:36,201 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:8080
+2025-09-16 09:06:36,215 - __main__ - WARNING - Failed to auto-detect GPU type: Uninitialized, using defaults
+2025-09-16 09:06:36,236 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 09:06:36,236 - __main__ - INFO - GPU Warming Server started
+2025-09-16 09:07:27,901 - __main__ - INFO - GPU warming loop started
+2025-09-16 09:07:27,902 - __main__ - INFO - GPU warming started successfully
+2025-09-16 09:07:27,902 - __main__ - INFO - GPU Status - Temp: 26°C, Power: 14.8W, GPU Util: 0%, Memory: 0.6GB/95.6GB
+2025-09-16 09:07:57,906 - __main__ - INFO - GPU Status - Temp: 31°C, Power: 73.2W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:08:27,907 - __main__ - INFO - GPU Status - Temp: 33°C, Power: 73.2W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:08:57,908 - __main__ - INFO - GPU Status - Temp: 35°C, Power: 73.4W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:09:27,908 - __main__ - INFO - GPU Status - Temp: 37°C, Power: 73.3W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:09:57,909 - __main__ - INFO - GPU Status - Temp: 38°C, Power: 73.3W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:10:27,909 - __main__ - INFO - GPU Status - Temp: 39°C, Power: 72.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:10:57,910 - __main__ - INFO - GPU Status - Temp: 39°C, Power: 73.5W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:11:27,910 - __main__ - INFO - GPU Status - Temp: 40°C, Power: 73.5W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:11:57,911 - __main__ - INFO - GPU Status - Temp: 41°C, Power: 73.3W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:12:27,911 - __main__ - INFO - GPU Status - Temp: 41°C, Power: 73.6W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:12:57,933 - __main__ - INFO - GPU Status - Temp: 42°C, Power: 73.6W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:13:27,934 - __main__ - INFO - GPU Status - Temp: 42°C, Power: 73.5W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:13:57,934 - __main__ - INFO - GPU Status - Temp: 42°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:14:27,935 - __main__ - INFO - GPU Status - Temp: 42°C, Power: 73.4W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:14:57,935 - __main__ - INFO - GPU Status - Temp: 42°C, Power: 73.3W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:15:27,936 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.5W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:15:57,937 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:16:27,937 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:16:57,938 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:17:27,938 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:17:57,939 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:18:27,939 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:18:57,940 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:19:27,940 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:19:57,941 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 74.0W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:20:27,941 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:20:57,942 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:21:27,943 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 74.0W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:21:57,943 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:22:27,944 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:22:57,944 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:23:27,945 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:23:57,945 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:24:27,946 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:24:57,946 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.6W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:25:27,947 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:25:57,947 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:26:27,948 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:26:57,963 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:27:27,964 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.6W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:27:57,964 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:28:27,965 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 74.1W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:28:57,965 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:29:27,966 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.9W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:29:57,966 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:30:27,967 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.1W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:30:57,967 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.8W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:31:27,968 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:31:57,968 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 73.7W, GPU Util: 1%, Memory: 1.4GB/95.6GB
+2025-09-16 09:32:17,520 - __main__ - INFO - Stopping GPU warming...
+2025-09-16 09:32:17,526 - __main__ - INFO - GPU warming loop stopped
+2025-09-16 09:32:22,526 - __main__ - INFO - GPU warming stopped
+2025-09-16 09:32:22,527 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 09:32:22,527 - __main__ - INFO - Received signal 15, shutting down...
+2025-09-16 09:33:04,141 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:8080
+2025-09-16 09:33:04,164 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 09:33:04,177 - __main__ - INFO - Auto-detected gaming GPU 'nvidia rtx pro 6000 blackwell max-q workstation edition': target=75°C, max=83°C
+2025-09-16 09:33:04,177 - __main__ - INFO - GPU Warming Server started
+2025-09-16 09:33:15,028 - __main__ - INFO - GPU warming loop started
+2025-09-16 09:33:15,029 - __main__ - INFO - GPU warming started successfully
+2025-09-16 09:33:15,046 - __main__ - INFO - GPU Status - Temp: 37°C, Power: 16.5W, GPU Util: 0%, Memory: 0.6GB/95.6GB
+2025-09-16 09:33:45,049 - __main__ - INFO - GPU Status - Temp: 41°C, Power: 88.7W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:34:15,050 - __main__ - INFO - GPU Status - Temp: 43°C, Power: 88.8W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:34:45,050 - __main__ - INFO - GPU Status - Temp: 44°C, Power: 89.1W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:35:15,051 - __main__ - INFO - GPU Status - Temp: 45°C, Power: 89.0W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:35:45,051 - __main__ - INFO - GPU Status - Temp: 45°C, Power: 89.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:36:15,052 - __main__ - INFO - GPU Status - Temp: 46°C, Power: 89.6W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:36:45,052 - __main__ - INFO - GPU Status - Temp: 47°C, Power: 89.5W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:37:15,053 - __main__ - INFO - GPU Status - Temp: 47°C, Power: 89.8W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:37:45,053 - __main__ - INFO - GPU Status - Temp: 47°C, Power: 89.8W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:38:15,054 - __main__ - INFO - GPU Status - Temp: 47°C, Power: 89.7W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:38:45,054 - __main__ - INFO - GPU Status - Temp: 48°C, Power: 90.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:39:15,055 - __main__ - INFO - GPU Status - Temp: 48°C, Power: 90.5W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:39:45,055 - __main__ - INFO - GPU Status - Temp: 48°C, Power: 89.9W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:40:15,056 - __main__ - INFO - GPU Status - Temp: 48°C, Power: 90.2W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:40:45,057 - __main__ - INFO - GPU Status - Temp: 48°C, Power: 90.0W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:41:15,057 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:41:45,058 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.5W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:42:15,058 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.1W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:42:45,059 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.6W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:43:15,059 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:43:45,060 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.6W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:44:15,060 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.4W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:44:45,061 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.6W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:45:15,061 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 89.7W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:45:45,062 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.4W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:46:15,062 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.0W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:46:45,063 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:47:15,063 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:47:45,064 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.5W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:48:15,064 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.6W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:48:45,065 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 91.0W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:49:15,065 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.3W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:49:45,083 - __main__ - INFO - GPU Status - Temp: 49°C, Power: 90.5W, GPU Util: 6%, Memory: 1.5GB/95.6GB
+2025-09-16 09:49:56,259 - __main__ - INFO - Stopping GPU warming...
+2025-09-16 09:49:56,267 - __main__ - INFO - GPU warming loop stopped
+2025-09-16 09:50:01,267 - __main__ - INFO - GPU warming stopped
+2025-09-16 09:50:01,267 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 09:50:01,268 - __main__ - INFO - Received signal 2, shutting down...
+2025-09-16 09:50:07,373 - __main__ - INFO - Starting GPU Warming Server on 0.0.0.0:8080
+2025-09-16 09:50:07,396 - __main__ - INFO - Found 1 GPU device(s)
+2025-09-16 09:50:07,408 - __main__ - INFO - Using manual temperature settings: target=70°C, max=80°C
+2025-09-16 09:50:07,408 - __main__ - INFO - GPU Warming Server started
+2025-09-16 09:50:10,845 - __main__ - INFO - GPU warming loop started
+2025-09-16 09:50:10,846 - __main__ - INFO - GPU warming started successfully
+2025-09-16 09:50:10,856 - __main__ - INFO - GPU Status - Temp: 46°C, Power: 19.1W, GPU Util: 0%, Memory: 0.6GB/95.6GB
+2025-09-16 09:50:40,859 - __main__ - INFO - GPU Status - Temp: 68°C, Power: 300.0W, GPU Util: 99%, Memory: 2.2GB/95.6GB
+2025-09-16 09:51:10,860 - __main__ - INFO - GPU Status - Temp: 72°C, Power: 300.1W, GPU Util: 99%, Memory: 2.2GB/95.6GB
+2025-09-16 09:51:40,860 - __main__ - INFO - GPU Status - Temp: 72°C, Power: 186.4W, GPU Util: 57%, Memory: 17.3GB/95.6GB
+2025-09-16 09:52:10,861 - __main__ - INFO - GPU Status - Temp: 72°C, Power: 156.3W, GPU Util: 99%, Memory: 19.9GB/95.6GB
+2025-09-16 09:52:40,861 - __main__ - INFO - GPU Status - Temp: 68°C, Power: 92.4W, GPU Util: 0%, Memory: 17.3GB/95.6GB
+2025-09-16 09:53:10,862 - __main__ - INFO - GPU Status - Temp: 71°C, Power: 300.0W, GPU Util: 98%, Memory: 17.3GB/95.6GB
+2025-09-16 09:53:40,862 - __main__ - INFO - GPU Status - Temp: 68°C, Power: 119.2W, GPU Util: 0%, Memory: 17.3GB/95.6GB
+2025-09-16 09:54:10,863 - __main__ - INFO - GPU Status - Temp: 73°C, Power: 300.0W, GPU Util: 99%, Memory: 17.3GB/95.6GB
+2025-09-16 09:54:40,863 - __main__ - INFO - GPU Status - Temp: 73°C, Power: 299.7W, GPU Util: 99%, Memory: 17.7GB/95.6GB
+2025-09-16 09:55:10,864 - __main__ - INFO - GPU Status - Temp: 72°C, Power: 225.4W, GPU Util: 99%, Memory: 17.3GB/95.6GB
+2025-09-16 09:55:40,864 - __main__ - INFO - GPU Status - Temp: 72°C, Power: 189.5W, GPU Util: 99%, Memory: 17.3GB/95.6GB
+2025-09-16 09:56:10,865 - __main__ - INFO - GPU Status - Temp: 68°C, Power: 100.2W, GPU Util: 1%, Memory: 17.3GB/95.6GB
+2025-09-16 09:56:39,268 - __main__ - INFO - Stopping GPU warming...
+2025-09-16 09:56:39,278 - __main__ - INFO - GPU warming loop stopped
+2025-09-16 09:56:40,865 - __main__ - INFO - GPU warming stopped
+2025-09-16 09:56:40,865 - __main__ - INFO - GPU Warming Server stopped
+2025-09-16 09:56:40,866 - __main__ - INFO - Received signal 2, shutting down...
